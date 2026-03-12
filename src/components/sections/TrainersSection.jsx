@@ -46,7 +46,7 @@ export default function TrainersSection() {
   const isInView = useInView(ref, { once: true, margin: '-80px' });
 
   return (
-    <section id="trainers" className="section-padding bg-charcoal relative overflow-hidden">
+    <section id="trainers" className="section-padding relative overflow-hidden" style={{ background: 'rgba(26,26,26,0.6)' }}>
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
       <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent" />
 

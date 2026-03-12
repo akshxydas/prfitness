@@ -35,7 +35,7 @@ export default function ContactSection() {
   const isInView = useInView(ref, { once: true, margin: '-80px' });
 
   return (
-    <section id="contact" className="section-padding bg-dark-bg relative overflow-hidden">
+    <section id="contact" className="section-padding relative overflow-hidden" style={{ background: 'rgba(10,10,10,0.55)' }}>
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
       {/* Background glow */}
       <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-primary/5 rounded-full blur-3xl pointer-events-none" />

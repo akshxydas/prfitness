@@ -55,7 +55,7 @@ export default function ProgramsSection() {
   const isInView = useInView(ref, { once: true, margin: '-80px' });
 
   return (
-    <section id="programs" className="section-padding bg-dark-bg relative overflow-hidden">
+    <section id="programs" className="section-padding relative overflow-hidden" style={{ background: 'rgba(10,10,10,0.55)' }}>
       {/* Background decoration */}
       <div className="absolute top-20 right-0 w-96 h-96 bg-primary/3 rounded-full blur-3xl pointer-events-none" />
 

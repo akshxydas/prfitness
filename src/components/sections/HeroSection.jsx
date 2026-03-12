@@ -1,4 +1,3 @@
-import { useRef } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronDown, Play } from 'lucide-react';
 import Scene3D from '../3d/Scene3D';
@@ -16,33 +15,9 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center overflow-hidden bg-dark-bg"
+      className="relative min-h-screen flex items-center overflow-hidden"
     >
-      {/* Animated radial gradient background */}
-      <div
-        className="absolute inset-0 z-0"
-        style={{
-          background: `
-            radial-gradient(ellipse 80% 60% at 50% 50%, rgba(239,35,60,0.08) 0%, transparent 70%),
-            radial-gradient(ellipse 60% 80% at 80% 20%, rgba(239,35,60,0.05) 0%, transparent 60%),
-            #0a0a0a
-          `,
-        }}
-      />
-
-      {/* Grid lines overlay */}
-      <div
-        className="absolute inset-0 z-0 opacity-[0.04]"
-        style={{
-          backgroundImage: `
-            linear-gradient(rgba(255,255,255,0.5) 1px, transparent 1px),
-            linear-gradient(90deg, rgba(255,255,255,0.5) 1px, transparent 1px)
-          `,
-          backgroundSize: '60px 60px',
-        }}
-      />
-
-      {/* 3D Scene - takes up right half on desktop, full on mobile behind text */}
+      {/* 3D Scene - overlaid above the global LightPillar background */}
       <div className="absolute inset-0 z-10">
         <Scene3D scrollProgress={scrollProgress} />
       </div>

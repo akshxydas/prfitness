@@ -25,7 +25,7 @@ export default function AboutSection() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   return (
-    <section id="about" className="section-padding bg-charcoal relative overflow-hidden">
+    <section id="about" className="section-padding relative overflow-hidden" style={{ background: 'rgba(26,26,26,0.6)' }}>
       {/* Red accent lines */}
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
       <div className="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent" />

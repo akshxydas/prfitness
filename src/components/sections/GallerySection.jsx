@@ -16,7 +16,7 @@ export default function GallerySection() {
   const isInView = useInView(ref, { once: true, margin: '-80px' });
 
   return (
-    <section id="gallery" className="section-padding bg-dark-bg relative overflow-hidden">
+    <section id="gallery" className="section-padding relative overflow-hidden" style={{ background: 'rgba(10,10,10,0.55)' }}>
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-primary/40 to-transparent" />
 
       <div className="section-container" ref={ref}>

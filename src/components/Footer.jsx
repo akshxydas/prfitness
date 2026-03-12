@@ -40,7 +40,7 @@ export default function Footer() {
   };
 
   return (
-    <footer className="bg-charcoal border-t border-border-subtle">
+    <footer className="border-t border-border-subtle" style={{ background: 'rgba(26,26,26,0.8)' }}>
       <div className="section-container py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           {/* Brand */}
